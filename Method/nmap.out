@@ -1,0 +1,28 @@
+# Nmap 7.99 scan initiated Thu Dec 17 16:23:20 2026 as: /usr/lib/nmap/nmap --privileged -A -Pn -T4 -p22,80 -oN nmap.out 10.0.0.79
+Nmap scan report for method.localdomain (10.0.0.79)
+Host is up (0.00030s latency).
+
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.4p1 Debian 5+deb11u7 (protocol 2.0)
+| ssh-hostkey: 
+|   3072 f0:e6:24:fb:9e:b0:7a:1a:bd:f7:b1:85:23:7f:b1:6f (RSA)
+|   256 99:c8:74:31:45:10:58:b0:ce:cc:63:b4:7a:82:57:3d (ECDSA)
+|_  256 60:da:3e:31:38:fa:b5:49:ab:48:c3:43:2c:9f:d1:32 (ED25519)
+80/tcp open  http    lighttpd 1.4.59
+|_http-title: Welcome page
+|_http-server-header: lighttpd/1.4.59
+MAC Address: 08:00:27:32:81:D8 (Oracle VirtualBox virtual NIC)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose|router
+Running: Linux 4.X|5.X, MikroTik RouterOS 7.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5 cpe:/o:mikrotik:routeros:7 cpe:/o:linux:linux_kernel:5.6.3
+OS details: Linux 4.15 - 5.19, OpenWrt 21.02 (Linux 5.4), MikroTik RouterOS 7.2 - 7.5 (Linux 5.6.3)
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   0.30 ms method.localdomain (10.0.0.79)
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 17 16:23:28 2026 -- 1 IP address (1 host up) scanned in 7.94 seconds

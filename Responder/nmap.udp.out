@@ -1,0 +1,1 @@
+# Nmap 7.99 scan initiated Tue Dec 22 12:17:32 2026 as: /usr/lib/nmap/nmap --privileged -T4 -sU -oN nmap.udp.out 10.0.0.34

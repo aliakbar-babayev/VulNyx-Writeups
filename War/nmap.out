@@ -1,0 +1,37 @@
+# Nmap 7.99 scan initiated Thu Dec 24 19:51:37 2026 as: /usr/lib/nmap/nmap --privileged -A -Pn -T4 -p135,139,445,8080 -oN nmap.out 10.0.0.93
+Nmap scan report for WAR.localdomain (10.0.0.93)
+Host is up (0.00020s latency).
+
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+8080/tcp open  http          Apache Tomcat (language: en)
+|_http-favicon: Apache Tomcat
+|_http-open-proxy: Proxy might be redirecting requests
+|_http-title: Apache Tomcat/11.0.1
+MAC Address: 08:00:27:33:DC:10 (Oracle VirtualBox virtual NIC)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Microsoft Windows 10
+OS CPE: cpe:/o:microsoft:windows_10
+OS details: Microsoft Windows 10 1709 - 22H2
+Network Distance: 1 hop
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: 11h59m56s
+| smb2-time: 
+|   date: 2026-12-25T03:51:43
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+|_nbstat: NetBIOS name: WAR, NetBIOS user: <unknown>, NetBIOS MAC: 08:00:27:33:dc:10 (Oracle VirtualBox virtual NIC)
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   0.20 ms WAR.localdomain (10.0.0.93)
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 24 19:51:51 2026 -- 1 IP address (1 host up) scanned in 13.44 seconds
